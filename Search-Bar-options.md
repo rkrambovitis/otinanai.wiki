@@ -17,6 +17,7 @@ Otinanai has a few tricks up it's sleeve. However most are only know to it's cre
 
 ## Display Options ##
  * `--ss` show spikes, i.e. don't filter viewable graph to 99 percentile.
+ * `--ne` no events, i.e. the little red triangles. Too many on too many graphs makes the page slow.
  * `--nb` no search bar, i.e. for embedding
  * `--nd` no details (units, percentiles, types, max etc), i.e. for embedding
  * `--ng` no graphs. Creates a sortable table with min, max, percentiles etc. Fast for many graphs.
