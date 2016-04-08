@@ -1,7 +1,7 @@
 # Synopsis #
 Otinanai has a few tricks up it's sleeve. However most are only know to it's creator.  
 
-## keyword selection ##
+## Keyword selection ##
  * `foo` All keywords that contain "foo"
  * `foo -bar` all keywords that contain "foo" but don't contain "bar"
  * `foo +bar` all keywords that contain "foo" but also contain "bar". i.e. remove those that don't contain "bar"
@@ -38,14 +38,14 @@ Time range defaults to last 6 hours.
  * `@3d --vs 7d` last 3 days vs same time range 7 days ago.
 You get the gist of it...  
 
-## dashboards ##
+## Dashboards ##
  1. Click on dashboard name "default" which is right of dashboard to create your own dashboard.
  2. Any graph you want stored on dashboard, click on the "star" button and it will be stored to your dashboard.
  3. Click on the "dial" icon (next to dashboard name) to go to dashboard.
  4. Rearrange graphs using "move" icon
  5. Remove graph from dashboard by un-starring it
 
-## starred (wip) ##
+## Starred (wip) ##
  * `--togglestar` stores current search query to starred list
  * `--starred` displays "starred" queries.
 
@@ -56,7 +56,7 @@ You get the gist of it...
  * ex: `bandwidth --units bits`
  * `--stored` shows a list of multiplier / units set, so you can re-set them if you've added more that match.
 
-## manipulating keywords ##
+## Manipulating keywords ##
  * `--delete` delete matching keywords (displays "are you sure" page with list of matching keywords)
  * `--delete --force` really deletes matching keywords.
  * `--na` disables alarm checking for matching keywords.
