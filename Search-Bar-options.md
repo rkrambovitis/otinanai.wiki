@@ -6,7 +6,7 @@ Otinanai has a few tricks up it's sleeve. However most are only know to it's cre
  * `foo -bar` all keywords that contain "foo" but don't contain "bar"
  * `foo +bar` all keywords that contain "foo" but also contain "bar". i.e. remove those that don't contain "bar"
  * `^foo` all keywords that start with "foo"
- * `bar$` all keywords that end with "bar$"
+ * `bar$` all keywords that end with "bar"
  * `--alarms` all keywords that are in "alarm" state.
 
 ## Graph Types ##
