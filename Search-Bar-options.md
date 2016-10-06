@@ -16,6 +16,7 @@ Otinanai has a few tricks up it's sleeve. However most are only know to it's cre
  * `--percentiles` draws a graph of percentiles rather than data. Note that otinanai aggregates by default, so percentiles are not entirely accurate.
 
 ## Display Options ##
+ * `--dark` use dark theme.
  * `--ss` show spikes, i.e. don't filter viewable graph to 99 percentile.
  * `--ne` no events, i.e. the little red triangles. Too many on too many graphs makes the page slow.
  * `--nb` no search bar, i.e. for embedding
